@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Free game to play guess the country - Anthony">
+  <title>Geography Guess Master</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon.png">
+  <link rel="icon" type="image/x-icon" href="favicon.png">
+  <link rel="apple-touch-icon" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="container fade">
+    <h1>🌍 Geography Guess Master</h1>
+
+    <div class="top-bar">
+<div class="difficulty-row">
+  <label>Difficulty:</label>
+  <select id="difficultySelect">
+    <option value="easy">Easy</option>
+    <option value="medium">Medium</option>
+    <option value="hard">Hard</option>
+  </select>
+</div>
+
+    </div>
+
+    <img id="flag" class="flag-img" src="" alt="Flag">
+
+    <div id="options" class="options"></div>
+
+    <p id="status" class="status"></p>
+
+  </div>
+
+  <audio id="clickSound" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_5eac9e6e91.mp3?filename=click-124467.mp3"></audio>
+  <audio id="correctSound" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_f2b9db6097.mp3?filename=correct-2-46134.mp3"></audio>
+  <audio id="wrongSound" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_2fdfd3dbab.mp3?filename=error-126627.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
